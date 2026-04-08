@@ -118,6 +118,7 @@ The table below follows the subsection in the paper and distinguishes **historic
 
 ---
 
+
 ## The Concept and Scope of AI
 
 The table below follows the taxonomy in the paper subsection and separates **historical stage** from **specific technical line**, so symbolic AI, statistical ML, RL, deep learning, foundation models, and agentic AI are not conflated into one label.
