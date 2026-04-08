@@ -42,11 +42,11 @@
 ## 🏡 Overview
 This repository accompanies the survey paper **AI and Social Sciences: New AI, New Studies, and New Social Sciences**.
 
-**Full author list:** Qinghua Ni, Fei Lin, Hui Zhang, Tengchao Zhang, Xiao Xue, Linyuan Lyu, Bohan Zhang, Yue Lu, Dong Li, Linyao Yang, Peijun Ye, Xuan Li, Xiaolong Zheng, Xiao-Feng Jia, and Fei-Yue Wang.
-
 **Repository maintainers:** [Qinghua Ni](mailto:qinghua.ni@ieee.org), [Fei Lin](mailto:feilin@ieee.org), and [Tengchao Zhang](mailto:zhangtengchao@ieee.org).
 
 This repository is designed as a structured, citation-oriented companion resource rather than a plain paper appendix. It organizes literature, tools, benchmarks, and representative domain studies under a unified `AI x SS` perspective.
+
+If you find it useful, please star ⭐ this repo and [cite](#citation) the paper.
 
 ---
 
@@ -65,8 +65,9 @@ This repository primarily curates the tables and resources referenced in the sur
 ---
 
 ## 🔥 Updates
-- **[2025]** This repository is actively curated as a structured resource for the intersection of **Artificial Intelligence (AI)** and **Social Sciences (SS)**.
-- Suggestions, corrections, and pull requests are welcome.
+- **[2026-04]** This repository is actively curated as a structured resource for the intersection of **Artificial Intelligence (AI)** and **Social Sciences (SS)**.
+
+> If you have any questions or suggestions, please feel free to open an [issue](https://github.com/linfei-mise/Awesome-AI-x-SS/issues) or contact us via [email](mailto:feilin@ieee.org).
 
 ---
 
@@ -94,7 +95,7 @@ This repository primarily curates the tables and resources referenced in the sur
 - [Star History](#star-history)
 - [Citation](#citation)
 - [License](#license)
-- [Repository Maintainers](#repository-maintainers)
+- [Contact](#contact)
 
 ---
 
@@ -460,5 +461,7 @@ This repository is released under the [MIT License](LICENSE).
 
 ---
 
-## 🤝 Repository Maintainers
-This repository is currently curated and maintained by [Qinghua Ni](mailto:qinghua.ni@ieee.org), [Fei Lin](mailto:feilin@ieee.org), and [Tengchao Zhang](mailto:zhangtengchao@ieee.org).
+## 📮 Contact
+If you have any questions about this repository, feel free to get in touch with **Yonglin Tian** [📧](mailto:yonglin.tian@ia.ac.cn) or **Fei Lin** [📧](mailto:feilin@ieee.org).
+
+*(If you would like to contribute to this repo, please open an Issue or Pull Request.)*
