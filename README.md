@@ -95,26 +95,101 @@ This repository primarily curates the tables and resources referenced in the sur
 
 ## Concepts and Scope of Social Sciences
 
-The table below follows the subsection in the paper and distinguishes **historical stage** from the more specific **theoretical or methodological orientation** discussed in the text.
-
-| **Stage** | **Orientation / Methodological Shift** | **Key Point in the Subsection** | **Representative Reference** |
-|:---:|:---|:---|:---|
-| Traditional SS | Field formation and core problem orientation | Modern social transformation gradually gave SS relatively stable research objects and a basic problem orientation. | [Selcer (2017)](https://doi.org/10.1017/9781316795514.005) |
-| Traditional SS | Social facts tradition | Social facts should be treated as observable things that can be systematically analyzed. | [Durkheim (1895/1982)](https://doi.org/10.1007/978-1-349-16939-9) |
-| Traditional SS | Interpretive sociology | Social inquiry must also attend to the meanings actors attach to their actions. | [Weber (1922/1978)](https://doi.org/10.1525/9780520350090) |
-| Traditional SS | Core social research methods | Surveys, interviews, ethnography, archival research, and statistical analysis formed a mature methodological repertoire. | [Alasuutari et al. (eds., 2008)](https://doi.org/10.4135/9781446212165) |
-| Computational SS | Digital trace data | Platforms, social media, and digital systems make large-scale behavioral traces available for near-real-time observation. | [Golder and Macy (2014)](https://doi.org/10.1146/annurev-soc-071913-043145) |
-| Computational SS | Field-defining program | Computational social science became a recognizable research direction rather than an ad hoc use of digital data. | [Lazer et al. (2009)](https://doi.org/10.1126/science.1167742) |
-| Computational SS | Data access, privacy, and theory linkage | Expanded scale also brought unequal data access, platform closure, privacy constraints, and theory-method integration challenges. | [Lazer et al. (2020)](https://doi.org/10.1126/science.aaz8170) |
-| Computational SS | Sociology-computation integration | Computational methods must still be connected to sociological explanation rather than reduced to data mining. | [Edelmann et al. (2020)](https://doi.org/10.1146/annurev-soc-121919-054621) |
-| Computational SS | New research object | Intelligent machines can themselves become behavioral actors and thus objects of social-scientific inquiry. | [Rahwan et al. (2019)](https://doi.org/10.1038/s41586-019-1138-y) |
-| AI-Enabled SS | LLM-assisted annotation and content analysis | Large models can directly participate in text annotation and content analysis with high efficiency and consistency. | [Gilardi et al. (2023)](https://doi.org/10.1073/pnas.2305016120) |
-| AI-Enabled SS | LLMs in computational SS workflows | Large language models may substantially reshape coding, analysis, and workflow design in computational social science. | [Ziems et al. (2024)](https://doi.org/10.1162/coli_a_00502) |
-| AI-Enabled SS | Simulated subjects and experimental rehearsal | LLMs can simulate multiple humans and help replicate selected human-subject studies. | [Aher et al. (2023)](https://proceedings.mlr.press/v202/aher23a.html) |
-| AI-Enabled SS | Synthetic respondents for survey research | Model-generated substitutes can support survey rehearsal, but they also foreground validity risks. | [Bisbee et al. (2024)](https://doi.org/10.1017/pan.2024.3) |
-| AI-Enabled SS | LLM-driven social simulation and ABM | Agent-based modeling and simulation are increasingly being rebuilt around large-model capabilities. | [Gao et al. (2024)](https://doi.org/10.1057/s41599-024-03611-3) |
-| AI-Enabled SS | Evaluation and methodological rigor | Stronger model capabilities increase the need for explicit evaluation criteria and careful research design. | [Abdurahman et al. (2025)](https://doi.org/10.1177/25152459251318413) |
-| AI-Enabled SS | Bidirectional AI x SS framing | AI for social science and social science of AI should be understood together rather than as isolated directions. | [Xu et al. (2024)](https://doi.org/10.1016/j.ipm.2024.103665) |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Stage</th>
+      <th align="left">Orientation / Methodological Shift</th>
+      <th align="left">Key Point in the Subsection</th>
+      <th align="left">Representative Reference</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4" align="center" valign="middle"><strong>Traditional SS</strong></td>
+      <td>Field formation and core problem orientation</td>
+      <td>Modern social transformation gradually gave SS relatively stable research objects and a basic problem orientation.</td>
+      <td><a href="https://doi.org/10.1017/9781316795514.005">Selcer (2017)</a></td>
+    </tr>
+    <tr>
+      <td>Social facts tradition</td>
+      <td>Social facts should be treated as observable things that can be systematically analyzed.</td>
+      <td><a href="https://doi.org/10.1007/978-1-349-16939-9">Durkheim (1895/1982)</a></td>
+    </tr>
+    <tr>
+      <td>Interpretive sociology</td>
+      <td>Social inquiry must also attend to the meanings actors attach to their actions.</td>
+      <td><a href="https://doi.org/10.1525/9780520350090">Weber (1922/1978)</a></td>
+    </tr>
+    <tr>
+      <td>Core social research methods</td>
+      <td>Surveys, interviews, ethnography, archival research, and statistical analysis formed a mature methodological repertoire.</td>
+      <td><a href="https://doi.org/10.4135/9781446212165">Alasuutari et al. (eds., 2008)</a></td>
+    </tr>
+    <tr>
+      <td rowspan="5" align="center" valign="middle"><strong>Computational SS</strong></td>
+      <td>Digital trace data</td>
+      <td>Platforms, social media, and digital systems make large-scale behavioral traces available for near-real-time observation.</td>
+      <td><a href="https://doi.org/10.1146/annurev-soc-071913-043145">Golder and Macy (2014)</a></td>
+    </tr>
+    <tr>
+      <td>Field-defining program</td>
+      <td>Computational social science became a recognizable research direction rather than an ad hoc use of digital data.</td>
+      <td><a href="https://doi.org/10.1126/science.1167742">Lazer et al. (2009)</a></td>
+    </tr>
+    <tr>
+      <td>Data access, privacy, and theory linkage</td>
+      <td>Expanded scale also brought unequal data access, platform closure, privacy constraints, and theory-method integration challenges.</td>
+      <td><a href="https://doi.org/10.1126/science.aaz8170">Lazer et al. (2020)</a></td>
+    </tr>
+    <tr>
+      <td>Sociology-computation integration</td>
+      <td>Computational methods must still be connected to sociological explanation rather than reduced to data mining.</td>
+      <td><a href="https://doi.org/10.1146/annurev-soc-121919-054621">Edelmann et al. (2020)</a></td>
+    </tr>
+    <tr>
+      <td>New research object</td>
+      <td>Intelligent machines can themselves become behavioral actors and thus objects of social-scientific inquiry.</td>
+      <td><a href="https://doi.org/10.1038/s41586-019-1138-y">Rahwan et al. (2019)</a></td>
+    </tr>
+    <tr>
+      <td rowspan="7" align="center" valign="middle"><strong>AI-Enabled SS</strong></td>
+      <td>LLM-assisted annotation and content analysis</td>
+      <td>Large models can directly participate in text annotation and content analysis with high efficiency and consistency.</td>
+      <td><a href="https://doi.org/10.1073/pnas.2305016120">Gilardi et al. (2023)</a></td>
+    </tr>
+    <tr>
+      <td>LLMs in computational SS workflows</td>
+      <td>Large language models may substantially reshape coding, analysis, and workflow design in computational social science.</td>
+      <td><a href="https://doi.org/10.1162/coli_a_00502">Ziems et al. (2024)</a></td>
+    </tr>
+    <tr>
+      <td>Simulated subjects and experimental rehearsal</td>
+      <td>LLMs can simulate multiple humans and help replicate selected human-subject studies.</td>
+      <td><a href="https://proceedings.mlr.press/v202/aher23a.html">Aher et al. (2023)</a></td>
+    </tr>
+    <tr>
+      <td>Synthetic respondents for survey research</td>
+      <td>Model-generated substitutes can support survey rehearsal, but they also foreground validity risks.</td>
+      <td><a href="https://doi.org/10.1017/pan.2024.3">Bisbee et al. (2024)</a></td>
+    </tr>
+    <tr>
+      <td>LLM-driven social simulation and ABM</td>
+      <td>Agent-based modeling and simulation are increasingly being rebuilt around large-model capabilities.</td>
+      <td><a href="https://doi.org/10.1057/s41599-024-03611-3">Gao et al. (2024)</a></td>
+    </tr>
+    <tr>
+      <td>Evaluation and methodological rigor</td>
+      <td>Stronger model capabilities increase the need for explicit evaluation criteria and careful research design.</td>
+      <td><a href="https://doi.org/10.1177/25152459251318413">Abdurahman et al. (2025)</a></td>
+    </tr>
+    <tr>
+      <td>Bidirectional AI x SS framing</td>
+      <td>AI for social science and social science of AI should be understood together rather than as isolated directions.</td>
+      <td><a href="https://doi.org/10.1016/j.ipm.2024.103665">Xu et al. (2024)</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
