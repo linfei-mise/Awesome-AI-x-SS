@@ -37,35 +37,9 @@
 
 <hr/>
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Methodological Pathways</strong><br/>
-      Data Representation<br/>
-      Analysis and Modeling<br/>
-      Simulation and Experiments<br/>
-      Decision and Optimization
-    </td>
-    <td align="center" width="33%">
-      <strong>Representative Domains</strong><br/>
-      Finance<br/>
-      Communication<br/>
-      Management<br/>
-      Art and Education
-    </td>
-    <td align="center" width="33%">
-      <strong>Conceptual Backbone</strong><br/>
-      AI4SS and SS4AI<br/>
-      Parallel Intelligence<br/>
-      CPSS and ACP<br/>
-      Bidirectional Co-evolution
-    </td>
-  </tr>
-</table>
-
 ---
 
-## Overview
+## 🏡 Overview
 This repository accompanies the survey paper **AI and Social Sciences: New AI, New Studies, and New Social Sciences**.
 
 **Full author list:** Qinghua Ni, Fei Lin, Hui Zhang, Tengchao Zhang, Xiao Xue, Linyuan Lyu, Bohan Zhang, Yue Lu, Dong Li, Linyao Yang, Peijun Ye, Xuan Li, Xiaolong Zheng, Xiao-Feng Jia, and Fei-Yue Wang.
@@ -76,7 +50,7 @@ This repository is designed as a structured, citation-oriented companion resourc
 
 ---
 
-## Repository Scope
+## 🧭 Repository Scope
 This repository primarily curates the tables and resources referenced in the survey. The coverage includes:
 
 - **Concepts and Scope** of Social Sciences, AI, and Parallel Intelligence
@@ -90,13 +64,13 @@ This repository primarily curates the tables and resources referenced in the sur
 
 ---
 
-## Updates
+## 🔥 Updates
 - **[2025]** This repository is actively curated as a structured resource for the intersection of **Artificial Intelligence (AI)** and **Social Sciences (SS)**.
 - Suggestions, corrections, and pull requests are welcome.
 
 ---
 
-## Table of Contents
+## 🗂️ Table of Contents
 
 - [Overview](#overview)
 - [Repository Scope](#repository-scope)
@@ -460,12 +434,12 @@ The domain tables below compress the manuscript's domain overview. Study names l
 
 ---
 
-## Star History
+## 📈 Star History
 Star history will be added once the repository is publicly available on GitHub.
 
 ---
 
-## Citation
+## 📚 Citation
 If this repository contributes to your work, please consider citing the manuscript below:
 
 ```bibtex
@@ -481,10 +455,10 @@ If this repository contributes to your work, please consider citing the manuscri
 
 ---
 
-## License
+## ⚖️ License
 This repository is released under the [MIT License](LICENSE).
 
 ---
 
-## Repository Maintainers
+## 🤝 Repository Maintainers
 This repository is currently curated and maintained by [Qinghua Ni](mailto:qinghua.ni@ieee.org), [Fei Lin](mailto:feilin@ieee.org), and [Tengchao Zhang](mailto:zhangtengchao@ieee.org).
