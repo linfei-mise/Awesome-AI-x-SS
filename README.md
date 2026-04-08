@@ -196,49 +196,217 @@ This repository primarily curates the tables and resources referenced in the sur
 
 ## The Concept and Scope of AI
 
-The table below follows the taxonomy in the paper subsection and separates **historical stage** from **specific technical line**, so symbolic AI, statistical ML, RL, deep learning, foundation models, and agentic AI are not conflated into one label.
-
-| **Stage** | **Paradigm / Technical Line** | **Representative Model / Work** | **Year** | **Link** |
-|:---:|:---|:---|:---:|:---:|
-| Traditional AI | Foundational agenda | Dartmouth Proposal | 1956 | [Link](https://doi.org/10.1609/aimag.v27i4.1904) |
-| Traditional AI | Early neural networks | Perceptron | 1958 | [Link](https://doi.org/10.1037/h0042519) |
-| Traditional AI | Symbolic AI / expert systems | DENDRAL | 1969 | [Link](https://doi.org/10.1016/B978-0-934613-01-0.50023-9) |
-| Traditional AI | Symbolic AI / expert systems | MYCIN | 1975 | [Link](https://doi.org/10.1016/0010-4809(75)90018-0) |
-| Traditional AI | CNN precursor | Neocognitron | 1980 | [Link](https://doi.org/10.1007/BF00344251) |
-| Traditional AI | Deep learning foundations | Backpropagation | 1986 | [Link](https://doi.org/10.1038/323533a0) |
-| Traditional AI | Recurrent neural networks | RNN | 1990 | [Link](https://doi.org/10.1016/0364-0213(90)90002-E) |
-| Traditional AI | Reinforcement learning | Q-Learning | 1992 | [Link](https://doi.org/10.1007/BF00992698) |
-| Traditional AI | Canonical field synthesis | AI: A Modern Approach | 1995 | [Link](https://aima.cs.berkeley.edu/) |
-| Traditional AI | Statistical machine learning | SVM | 1995 | [Link](https://doi.org/10.1007/BF00994018) |
-| Traditional AI | Recurrent neural networks | LSTM | 1997 | [Link](https://doi.org/10.1162/neco.1997.9.8.1735) |
-| Traditional AI | CNN breakthrough | AlexNet | 2012 | [Link](https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html) |
-| Traditional AI | Deep reinforcement learning | DQN (Atari) | 2013 | [Link](https://arxiv.org/abs/1312.5602) |
-| Traditional AI | Very deep CNNs | ResNet | 2016 | [Link](https://doi.org/10.1109/CVPR.2016.90) |
-| Traditional AI | Transformer architecture | Transformer | 2017 | [Link](https://papers.nips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html) |
-| Traditional AI | Vision transformers | Vision Transformer (ViT) | 2020 | [Link](https://arxiv.org/abs/2010.11929) |
-| Generative AI | Latent-variable generative models | VAE | 2013 | [Link](https://arxiv.org/abs/1312.6114) |
-| Generative AI | Adversarial generative models | GAN | 2014 | [Link](https://papers.nips.cc/paper/2014/hash/5ca3e9b122f61f8f06494c97b1afccf3-Abstract.html) |
-| Generative AI | Diffusion models | Diffusion Models | 2015 | [Link](https://arxiv.org/abs/1503.03585) |
-| Generative AI | Denoising diffusion models | DDPM | 2020 | [Link](https://papers.nips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html) |
-| Generative AI | Large language models | GPT-3 | 2020 | [Link](https://papers.nips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html) |
-| Generative AI | Vision-language pretraining | CLIP | 2021 | [Link](https://arxiv.org/abs/2103.00020) |
-| Generative AI | Vision foundation models | DINO | 2021 | [Link](https://arxiv.org/abs/2104.14294) |
-| Generative AI | Large multimodal models | Gemini | 2023 | [Link](https://arxiv.org/abs/2312.11805) |
-| Generative AI | Open-weight LLMs | LLaMA | 2023 | [Link](https://arxiv.org/abs/2302.13971) |
-| Generative AI | Open-weight LLMs | Qwen | 2023 | [Link](https://arxiv.org/abs/2309.16609) |
-| Generative AI | Vision foundation models | SAM | 2023 | [Link](https://arxiv.org/abs/2304.02643) |
-| Generative AI | Vision-language models | LLaVA | 2023 | [Link](https://arxiv.org/abs/2304.08485) |
-| Generative AI | Diffusion transformers | DiT | 2023 | [Link](https://arxiv.org/abs/2212.09748) |
-| Generative AI | Large multimodal models | GPT-4o | 2024 | [Link](https://openai.com/index/gpt-4o-system-card/) |
-| Generative AI | Open-source LLMs | DeepSeek series | 2024 | [Link](https://arxiv.org/abs/2401.02954) |
-| Generative AI | Vision-language models | InternVL | 2024 | [Link](https://arxiv.org/abs/2312.14238) |
-| Generative AI | Reasoning models | OpenAI o1 | 2024 | [Link](https://www.openai.com/index/openai-o1-system-card/) |
-| Generative AI | Video generation | Sora | 2024 | [Link](https://openai.com/index/sora/) |
-| Generative AI | Reasoning models | DeepSeek-R1 | 2025 | [Link](https://arxiv.org/abs/2501.12948) |
-| AI Agent | Early software agents | Software Agents (early) | 1996 | [Link](https://doi.org/10.1007/BF00142924) |
-| AI Agent | Reinforcement-learning agents | RL Agents | 1996 | [Link](https://doi.org/10.1613/jair.301) |
-| AI Agent | LLM-based agents | LLM-based Agents Survey | 2024 | [Link](https://arxiv.org/abs/2308.11432) |
-| Agentic AI | Agentic systems paradigm | Agentic AI Survey | 2025 | [Link](https://doi.org/10.1007/s10462-025-11155-2) |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Stage</th>
+      <th align="left">Paradigm / Technical Line</th>
+      <th align="left">Representative Model / Work</th>
+      <th align="center">Year</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="16" align="center" valign="middle"><strong>Traditional AI</strong></td>
+      <td>Foundational agenda</td>
+      <td><a href="https://doi.org/10.1609/aimag.v27i4.1904">Dartmouth Proposal</a></td>
+      <td align="center">1956</td>
+    </tr>
+    <tr>
+      <td>Early neural networks</td>
+      <td><a href="https://doi.org/10.1037/h0042519">Perceptron</a></td>
+      <td align="center">1958</td>
+    </tr>
+    <tr>
+      <td>Symbolic AI / expert systems</td>
+      <td><a href="https://doi.org/10.1016/B978-0-934613-01-0.50023-9">DENDRAL</a></td>
+      <td align="center">1969</td>
+    </tr>
+    <tr>
+      <td>Symbolic AI / expert systems</td>
+      <td><a href="https://doi.org/10.1016/0010-4809(75)90018-0">MYCIN</a></td>
+      <td align="center">1975</td>
+    </tr>
+    <tr>
+      <td>CNN precursor</td>
+      <td><a href="https://doi.org/10.1007/BF00344251">Neocognitron</a></td>
+      <td align="center">1980</td>
+    </tr>
+    <tr>
+      <td>Deep learning foundations</td>
+      <td><a href="https://doi.org/10.1038/323533a0">Backpropagation</a></td>
+      <td align="center">1986</td>
+    </tr>
+    <tr>
+      <td>Recurrent neural networks</td>
+      <td><a href="https://doi.org/10.1016/0364-0213(90)90002-E">RNN</a></td>
+      <td align="center">1990</td>
+    </tr>
+    <tr>
+      <td>Reinforcement learning</td>
+      <td><a href="https://doi.org/10.1007/BF00992698">Q-Learning</a></td>
+      <td align="center">1992</td>
+    </tr>
+    <tr>
+      <td>Canonical field synthesis</td>
+      <td><a href="https://aima.cs.berkeley.edu/">AI: A Modern Approach</a></td>
+      <td align="center">1995</td>
+    </tr>
+    <tr>
+      <td>Statistical machine learning</td>
+      <td><a href="https://doi.org/10.1007/BF00994018">SVM</a></td>
+      <td align="center">1995</td>
+    </tr>
+    <tr>
+      <td>Recurrent neural networks</td>
+      <td><a href="https://doi.org/10.1162/neco.1997.9.8.1735">LSTM</a></td>
+      <td align="center">1997</td>
+    </tr>
+    <tr>
+      <td>CNN breakthrough</td>
+      <td><a href="https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html">AlexNet</a></td>
+      <td align="center">2012</td>
+    </tr>
+    <tr>
+      <td>Deep reinforcement learning</td>
+      <td><a href="https://arxiv.org/abs/1312.5602">DQN (Atari)</a></td>
+      <td align="center">2013</td>
+    </tr>
+    <tr>
+      <td>Very deep CNNs</td>
+      <td><a href="https://doi.org/10.1109/CVPR.2016.90">ResNet</a></td>
+      <td align="center">2016</td>
+    </tr>
+    <tr>
+      <td>Transformer architecture</td>
+      <td><a href="https://papers.nips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html">Transformer</a></td>
+      <td align="center">2017</td>
+    </tr>
+    <tr>
+      <td>Vision transformers</td>
+      <td><a href="https://arxiv.org/abs/2010.11929">Vision Transformer (ViT)</a></td>
+      <td align="center">2020</td>
+    </tr>
+    <tr>
+      <td rowspan="19" align="center" valign="middle"><strong>Generative AI</strong></td>
+      <td>Latent-variable generative models</td>
+      <td><a href="https://arxiv.org/abs/1312.6114">VAE</a></td>
+      <td align="center">2013</td>
+    </tr>
+    <tr>
+      <td>Adversarial generative models</td>
+      <td><a href="https://papers.nips.cc/paper/2014/hash/5ca3e9b122f61f8f06494c97b1afccf3-Abstract.html">GAN</a></td>
+      <td align="center">2014</td>
+    </tr>
+    <tr>
+      <td>Diffusion models</td>
+      <td><a href="https://arxiv.org/abs/1503.03585">Diffusion Models</a></td>
+      <td align="center">2015</td>
+    </tr>
+    <tr>
+      <td>Denoising diffusion models</td>
+      <td><a href="https://papers.nips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html">DDPM</a></td>
+      <td align="center">2020</td>
+    </tr>
+    <tr>
+      <td>Large language models</td>
+      <td><a href="https://papers.nips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html">GPT-3</a></td>
+      <td align="center">2020</td>
+    </tr>
+    <tr>
+      <td>Vision-language pretraining</td>
+      <td><a href="https://arxiv.org/abs/2103.00020">CLIP</a></td>
+      <td align="center">2021</td>
+    </tr>
+    <tr>
+      <td>Vision foundation models</td>
+      <td><a href="https://arxiv.org/abs/2104.14294">DINO</a></td>
+      <td align="center">2021</td>
+    </tr>
+    <tr>
+      <td>Large multimodal models</td>
+      <td><a href="https://arxiv.org/abs/2312.11805">Gemini</a></td>
+      <td align="center">2023</td>
+    </tr>
+    <tr>
+      <td>Open-weight LLMs</td>
+      <td><a href="https://arxiv.org/abs/2302.13971">LLaMA</a></td>
+      <td align="center">2023</td>
+    </tr>
+    <tr>
+      <td>Open-weight LLMs</td>
+      <td><a href="https://arxiv.org/abs/2309.16609">Qwen</a></td>
+      <td align="center">2023</td>
+    </tr>
+    <tr>
+      <td>Vision foundation models</td>
+      <td><a href="https://arxiv.org/abs/2304.02643">SAM</a></td>
+      <td align="center">2023</td>
+    </tr>
+    <tr>
+      <td>Vision-language models</td>
+      <td><a href="https://arxiv.org/abs/2304.08485">LLaVA</a></td>
+      <td align="center">2023</td>
+    </tr>
+    <tr>
+      <td>Diffusion transformers</td>
+      <td><a href="https://arxiv.org/abs/2212.09748">DiT</a></td>
+      <td align="center">2023</td>
+    </tr>
+    <tr>
+      <td>Large multimodal models</td>
+      <td><a href="https://openai.com/index/gpt-4o-system-card/">GPT-4o</a></td>
+      <td align="center">2024</td>
+    </tr>
+    <tr>
+      <td>Open-source LLMs</td>
+      <td><a href="https://arxiv.org/abs/2401.02954">DeepSeek series</a></td>
+      <td align="center">2024</td>
+    </tr>
+    <tr>
+      <td>Vision-language models</td>
+      <td><a href="https://arxiv.org/abs/2312.14238">InternVL</a></td>
+      <td align="center">2024</td>
+    </tr>
+    <tr>
+      <td>Reasoning models</td>
+      <td><a href="https://www.openai.com/index/openai-o1-system-card/">OpenAI o1</a></td>
+      <td align="center">2024</td>
+    </tr>
+    <tr>
+      <td>Video generation</td>
+      <td><a href="https://openai.com/index/sora/">Sora</a></td>
+      <td align="center">2024</td>
+    </tr>
+    <tr>
+      <td>Reasoning models</td>
+      <td><a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a></td>
+      <td align="center">2025</td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center" valign="middle"><strong>AI Agent</strong></td>
+      <td>Early software agents</td>
+      <td><a href="https://doi.org/10.1007/BF00142924">Software Agents (early)</a></td>
+      <td align="center">1996</td>
+    </tr>
+    <tr>
+      <td>Reinforcement-learning agents</td>
+      <td><a href="https://doi.org/10.1613/jair.301">RL Agents</a></td>
+      <td align="center">1996</td>
+    </tr>
+    <tr>
+      <td>LLM-based agents</td>
+      <td><a href="https://arxiv.org/abs/2308.11432">LLM-based Agents Survey</a></td>
+      <td align="center">2024</td>
+    </tr>
+    <tr>
+      <td rowspan="1" align="center" valign="middle"><strong>Agentic AI</strong></td>
+      <td>Agentic systems paradigm</td>
+      <td><a href="https://doi.org/10.1007/s10462-025-11155-2">Agentic AI Survey</a></td>
+      <td align="center">2025</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
