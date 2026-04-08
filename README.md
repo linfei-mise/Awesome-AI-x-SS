@@ -58,8 +58,6 @@ This repository primarily curates the tables and resources referenced in the sur
 - **Decision and Optimization** methods
 - **Representative Domains** including Finance, Communication, Management, Art, and Education
 
-> **Note**: The goal is to provide a structured, easy-to-navigate resource for researchers interested in the bidirectional co-evolution of AI and Social Sciences.
-
 <a id="updates"></a>
 ## 🔥 Updates
 - **[2026-04]** This repository is actively curated as a structured resource for the intersection of **Artificial Intelligence (AI)** and **Social Sciences (SS)**.
@@ -454,6 +452,6 @@ This repository is released under the [MIT License](LICENSE).
 
 <a id="contact"></a>
 ## 📮 Contact
-If you have any questions about this repository, feel free to get in touch with **Yonglin Tian** [📧](mailto:yonglin.tian@ia.ac.cn) or **Fei Lin** [📧](mailto:feilin@ieee.org).
+If you have any questions about this repository, feel free to contact **Qinghua Ni** [📧](mailto:qinghua.ni@ieee.org) or **Fei Lin** [📧](mailto:feilin@ieee.org).
 
 *(If you would like to contribute to this repo, please open an Issue or Pull Request.)*
