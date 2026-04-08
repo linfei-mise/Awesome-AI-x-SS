@@ -37,8 +37,7 @@
 
 <hr/>
 
----
-
+<a id="overview"></a>
 ## 🏡 Overview
 This repository accompanies the survey paper **AI and Social Sciences: New AI, New Studies, and New Social Sciences**.
 
@@ -48,8 +47,7 @@ This repository is designed as a structured, citation-oriented companion resourc
 
 If you find it useful, please star ⭐ this repo and [cite](#citation) the paper.
 
----
-
+<a id="repository-scope"></a>
 ## 🧭 Repository Scope
 This repository primarily curates the tables and resources referenced in the survey. The coverage includes:
 
@@ -62,15 +60,13 @@ This repository primarily curates the tables and resources referenced in the sur
 
 > **Note**: The goal is to provide a structured, easy-to-navigate resource for researchers interested in the bidirectional co-evolution of AI and Social Sciences.
 
----
-
+<a id="updates"></a>
 ## 🔥 Updates
 - **[2026-04]** This repository is actively curated as a structured resource for the intersection of **Artificial Intelligence (AI)** and **Social Sciences (SS)**.
 
 > If you have any questions or suggestions, please feel free to open an [issue](https://github.com/linfei-mise/Awesome-AI-x-SS/issues) or contact us via [email](mailto:feilin@ieee.org).
 
----
-
+<a id="table-of-contents"></a>
 ## 🗂️ Table of Contents
 
 - [Overview](#overview)
@@ -433,13 +429,11 @@ The domain tables below compress the manuscript's domain overview. Study names l
 | [Ethics of GenAI in Education](https://doi.org/10.1007/s44370-025-00031-y) | 2025 | - | Yes | Governance |
 | [Ethical Scenarios for AI in Ed](https://doi.org/10.1080/17439884.2025.2476217) | 2025 | - | Yes | Governance |
 
----
-
+<a id="star-history"></a>
 ## 📈 Star History
 Star history will be added once the repository is publicly available on GitHub.
 
----
-
+<a id="citation"></a>
 ## 📚 Citation
 If this repository contributes to your work, please consider citing the manuscript below:
 
@@ -454,13 +448,11 @@ If this repository contributes to your work, please consider citing the manuscri
 
 *This entry will be updated with venue, DOI, and/or arXiv information once the manuscript is public.*
 
----
-
+<a id="license"></a>
 ## ⚖️ License
 This repository is released under the [MIT License](LICENSE).
 
----
-
+<a id="contact"></a>
 ## 📮 Contact
 If you have any questions about this repository, feel free to get in touch with **Yonglin Tian** [📧](mailto:yonglin.tian@ia.ac.cn) or **Fei Lin** [📧](mailto:feilin@ieee.org).
 
