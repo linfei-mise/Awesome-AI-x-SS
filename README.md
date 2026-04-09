@@ -549,7 +549,6 @@ Representative open resources for LLM-based social simulation and experiments. Y
 | [Ye et al.](https://ieeexplore.ieee.org/document/10745584) | 2024 | Driving style | Dynamic driving style recognition |
 | [Ye et al.](https://ieeexplore.ieee.org/document/10621018) | 2024 | Personality shaping | Virtual-real human interaction |
 | [Ni et al.](https://doi.org/10.1109/JAS.2025.125567) | 2025 | Parallel theaters | From shadows of ISDOS to intelligence of decision theaters |
-| [Ni et al.](https://doi.org/10.11959/j.issn.2096-6652.202344) | 2023 | Theatrical art | Human-machine collaborative creation |
 | [Wang](https://doi.org/10.3969/j.issn.1674-1579.2025.01.003) | 2025 | Decision intelligence | Historical reflection from ISDOS to parallel theaters |
 | [Ye and Wang](https://doi.org/10.1109/MIS.2022.3208362) | 2022 | Parallel human | Cyber-physical social approach |
 | [Ye et al.](https://ieeexplore.ieee.org/document/10375505) | 2023 | Safe driving | Counterfactual evolutionary reasoning |
