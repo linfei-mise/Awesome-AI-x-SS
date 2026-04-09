@@ -51,13 +51,12 @@ If you find it useful, please star ⭐ this repo and [cite](#citation) the paper
 ## 🧭 Repository Scope
 This repository primarily curates the tables and resources referenced in the survey. The coverage includes:
 
-- **Concepts and Scope** of Social Sciences, AI, and Parallel Intelligence
+- **Concepts and Scope** of Aritificial Intelligence(AI), Social Sciences(SS), and Parallel Intelligence(PI)
 - **Data Representation** in AI x SS
 - **Analysis and Modeling** approaches
 - **Simulation and Experiments** platforms and studies
 - **Decision and Optimization** methods
 - **Representative Domains** including Finance, Communication, Management, Art, and Education
-
 <a id="updates"></a>
 ## 🔥 Updates
 - **[2026-04]** This repository is actively curated as a structured resource for the intersection of **Artificial Intelligence (AI)** and **Social Sciences (SS)**.
@@ -194,7 +193,7 @@ This repository primarily curates the tables and resources referenced in the sur
 ---
 
 
-## The Concept and Scope of AI
+## The Concept and Scope of Artificial Intelligence
 
 <table>
   <thead>
@@ -495,7 +494,7 @@ Representative studies in Analysis and Modeling under AI x SS.
 
 ## Simulation and Experiments
 
-Representative open resources for LLM-based social simulation and experiments. Years follow the resource-debut convention used in the paper table; resource names link directly to the corresponding project or repository.
+Key open resources for LLM-based social simulation and experiments. Years follow the resource-debut convention used in the paper table; resource names link directly to the corresponding project or repository.
 
 | **Name** | **Year** | **Type** | **Description** |
 |:---|:---:|:---|:---|
@@ -574,7 +573,7 @@ Representative open resources for LLM-based social simulation and experiments. Y
 
 ## Representative Domains under AI x SS
 
-The domain tables below compress the manuscript's domain overview. Study names link directly to the source. `AI4SS` marks studies where AI primarily supports social-scientific research, analysis, modeling, decision-making, or experimentation; `SS4AI` marks studies where social-scientific constraints, interpretations, or governance logics feed back into AI.
+The tables below condense the manuscript's domain overview. Study names link directly to the source. `AI4SS` marks studies where AI primarily supports social-scientific research, analysis, modeling, decision-making, or experimentation; `SS4AI` marks studies where social-scientific constraints, interpretations, or governance logics feed back into AI.
 
 ### Finance
 
