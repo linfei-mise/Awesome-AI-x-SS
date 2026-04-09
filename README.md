@@ -412,8 +412,6 @@ This repository primarily curates the tables and resources referenced in the sur
 
 ## Parallel Intelligence and Related Theoretical Extensions
 
-The table below follows the subsection in the paper and focuses on the concepts actually used to build the AI x SS framework, rather than the broader set of PI-related application examples.
-
 | **Component in the Subsection** | **Theoretical Focus** | **Role in the AI x SS Framework** | **Representative Reference** |
 |:---|:---|:---|:---|
 | PI foundation | Parallel intelligence as an approach to complex systems | Replaces one-time modeling with continual learning, experimentation, and optimization through virtual-real parallelism. | [Wang et al. (2016)](https://doi.org/10.1109/JAS.2016.7510067) |
@@ -526,8 +524,6 @@ Representative open resources for LLM-based social simulation and experiments. Y
 
 ## Decision and Optimization
 
-Representative studies in decision support, closed-loop optimization, and governance under the AI x SS perspective. Approach names link directly to the cited study.
-
 ### AI for SS: Decision Support
 
 | **Approach** | **Year** | **Focus** | **Key Contribution** |
@@ -552,7 +548,7 @@ Representative studies in decision support, closed-loop optimization, and govern
 | [Li et al.](https://doi.org/10.1109/TSMC.2022.3228594) | 2022 | Foundation models | Scenarios engineering for metaverse |
 | [Ye et al.](https://ieeexplore.ieee.org/document/10745584) | 2024 | Driving style | Dynamic driving style recognition |
 | [Ye et al.](https://ieeexplore.ieee.org/document/10621018) | 2024 | Personality shaping | Virtual-real human interaction |
-| [Qi et al.](https://ieeexplore.ieee.org/document/10570307) | 2024 | Virtual driver | Cognitive reinforcement learning |
+| [Ni et al.](https://doi.org/10.1109/JAS.2025.125567) | 2025 | Parallel theaters | From shadows of ISDOS to intelligence of decision theaters |
 | [Ni et al.](https://doi.org/10.11959/j.issn.2096-6652.202344) | 2023 | Theatrical art | Human-machine collaborative creation |
 | [Wang](https://doi.org/10.3969/j.issn.1674-1579.2025.01.003) | 2025 | Decision intelligence | Historical reflection from ISDOS to parallel theaters |
 | [Ye and Wang](https://doi.org/10.1109/MIS.2022.3208362) | 2022 | Parallel human | Cyber-physical social approach |
