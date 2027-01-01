@@ -517,6 +517,7 @@ Key open resources for LLM-based social simulation and experiments. Years follow
 | [AgentSociety Challenge](https://github.com/tsinghua-fib-lab/AgentSocietyChallenge) | 2025 | Benchmark / Simulator | Open benchmark for user simulation and recommendation |
 | [GenSim](https://github.com/TangJiakai/GenSim) | 2025 | Social Simulation | Large-scale, correctable social simulation platform |
 | [Shachi](https://github.com/SakanaAI/shachi) | 2025 | ABM Framework | Modular ABM framework with memory, tools, and reasoning |
+| [PersonaEvolve](https://github.com/HATS-ICT/PersonaEvolve) | 2025 | Social Simulation | Persona optimization for aligning LLM crowd behavior with expert expectations |
 | [LMAgent](https://github.com/yijunL/LMAgent) | 2026 | Multimodal Agent Society | Multimodal agent society for multi-user simulation |
 
 ---
